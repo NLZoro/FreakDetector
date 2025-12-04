@@ -143,4 +143,4 @@ gif_fps = 12
 ---
 
 
-Developed by **Chan** with help from ChatGPT.
+Developed by with help from ChatGPT.
