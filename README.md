@@ -143,4 +143,4 @@ gif_fps = 12
 ---
 
 
-Developed by with help from ChatGPT.
+Developed with the help of ChatGPT.
